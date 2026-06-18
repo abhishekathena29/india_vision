@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>India Vision Foundation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-container": "#683700",
+                    "tertiary": "#000e04",
+                    "secondary-fixed-dim": "#ffb77a",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#fe9832",
+                    "error": "#ba1a1a",
+                    "surface": "#f8f9fa",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#ffdcc2",
+                    "on-background": "#191c1d",
+                    "primary-fixed-dim": "#bfc2ff",
+                    "outline-variant": "#c6c5d5",
+                    "on-secondary-fixed-variant": "#6d3a00",
+                    "primary-fixed": "#e0e0ff",
+                    "on-primary-fixed-variant": "#3239a3",
+                    "inverse-primary": "#bfc2ff",
+                    "tertiary-fixed-dim": "#51df8e",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container-high": "#e7e8e9",
+                    "on-tertiary-fixed-variant": "#00522c",
+                    "on-secondary-fixed": "#2e1500",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#464653",
+                    "inverse-surface": "#2e3132",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#00006e",
+                    "secondary": "#8f4e00",
+                    "on-surface": "#191c1d",
+                    "on-tertiary-container": "#009d59",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#777eea",
+                    "primary": "#00003c",
+                    "surface-tint": "#4b53bc",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary-fixed": "#70fda7",
+                    "primary-container": "#000080",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#00210e",
+                    "tertiary-container": "#002812",
+                    "surface-dim": "#d9dadb",
+                    "surface-variant": "#e1e3e4",
+                    "outline": "#767684",
+                    "surface-container-low": "#f3f4f5",
+                    "background": "#f8f9fa",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "24px",
+                    "grid-gutter": "16px",
+                    "container-padding": "16px",
+                    "stack-gap": "12px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "label-sm": ["Atkinson Hyperlegible Next"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Atkinson Hyperlegible Next"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-sm-mobile": ["18px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased pb-24">
+<!-- TopAppBar Component -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-container-padding h-14 bg-surface dark:bg-background border-b border-outline-variant dark:border-outline">
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm-mobile font-bold text-primary dark:text-primary-fixed">India Vision</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors p-2 rounded-full flex items-center justify-center relative">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-secondary rounded-full"></span>
+</button>
+</div>
+</header>
+<main class="mt-14 pt-base px-container-padding space-y-section-gap max-w-2xl mx-auto">
+<!-- Hero Section -->
+<section class="relative rounded-xl overflow-hidden aspect-[16/9] shadow-sm bg-primary-container">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="A dignified close-up portrait of a hopeful individual in India, bathed in soft, natural golden hour sunlight. The background features a blurred, professional architectural setting, emphasizing a corporate and reliable atmosphere. The lighting is high-key and optimistic, using a sophisticated palette of deep navy and warm amber to convey empowerment and rehabilitation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA82KXP-IDKJSxH_lv36rWWGzoTeEIzw5x8vpRu5duQ4bx6neh3fNQICBI6HCNKGyRpX2iUtQQEgNjDWMUHdNzoa6RPxQcSye7thFsRZ6o-a9KA-NReqpNbaNRDlqdR8P8eqSjk7Bokxv2oZVVFShYgBzq7m6sN89XlZVWOgIxQ1ZU0p_V2Qr6PSNCh_JCBB9mhRce17OMiAXFTQ2p7WMkKl51XCrRUClgR0Zf5yx-tbZJzzZUgGcFRlH-idnuUuz8i7NstvKTb4e0"/>
+<div class="relative z-10 p-container-padding h-full flex flex-col justify-end text-white">
+<h2 class="font-headline-md text-headline-md mb-2">Empowering Change</h2>
+<p class="font-body-md text-on-primary-fixed mb-4 opacity-90 max-w-xs">India Vision Foundation is committed to social reform through rehabilitation and education.</p>
+<div class="flex gap-3">
+<button class="bg-secondary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-secondary-container transition-colors flex items-center gap-2 shadow-md active:scale-95">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+                        Support Room
+                    </button>
+</div>
+</div>
+</section>
+<!-- Search Bar -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-xl focus:ring-2 focus:ring-primary focus:border-primary transition-all text-body-md placeholder:text-on-surface-variant shadow-sm" placeholder="Search schemes, docs, or training..." type="text"/>
+</div>
+<!-- Quick Access Categories - Bento Grid Style -->
+<section>
+<div class="flex justify-between items-end mb-4">
+<h3 class="font-headline-sm text-primary">Quick Access</h3>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-xl flex flex-col items-center text-center hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance">account_balance</span>
+</div>
+<span class="font-label-md text-on-surface">Govt Schemes</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-xl flex flex-col items-center text-center hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-secondary-container/10 rounded-full flex items-center justify-center mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary" data-icon="school">school</span>
+</div>
+<span class="font-label-md text-on-surface">Scholarships</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-xl flex flex-col items-center text-center hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-tertiary-fixed-dim/20 rounded-full flex items-center justify-center mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="construction">construction</span>
+</div>
+<span class="font-label-md text-on-surface">Skill Training</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-xl flex flex-col items-center text-center hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-outline-variant/20 rounded-full flex items-center justify-center mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="folder_shared">folder_shared</span>
+</div>
+<span class="font-label-md text-on-surface">Essential Docs</span>
+</div>
+</div>
+</section>
+<!-- Upcoming Meeting Alert -->
+<section class="bg-primary text-white p-4 rounded-xl flex items-center gap-4 shadow-lg">
+<div class="bg-white/10 p-3 rounded-lg">
+<span class="material-symbols-outlined text-white" data-icon="event">event</span>
+</div>
+<div class="flex-1">
+<p class="font-label-sm text-secondary-fixed">Live Meeting - Today</p>
+<h4 class="font-label-md">Skill Re-entry Workshop</h4>
+<p class="font-label-sm opacity-80">Starts in 45 mins • 2:30 PM</p>
+</div>
+<button class="bg-white text-primary px-3 py-1 rounded-full font-label-md text-sm hover:bg-surface-bright transition-colors active:scale-95">
+                Join
+            </button>
+</section>
+<!-- Trending Schemes - Horizontal Scroll -->
+<section>
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-headline-sm text-primary">Trending Schemes</h3>
+<button class="text-secondary font-label-md flex items-center gap-1 hover:underline">
+                    View All <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="flex overflow-x-auto gap-4 no-scrollbar pb-2 -mx-2 px-2">
+<!-- Card 1 -->
+<div class="min-w-[280px] bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="h-32 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern tech training classroom where professional instructors guide students using laptops. The environment is bright and clean, reflecting a high-standard educational setting. The image uses soft blue and white tones to emphasize a corporate and institutional reliability, maintaining a clear and organized visual style for India Vision Foundation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPlKlCZRCu7ngmEKq4zlK81sCE5ODyT8XZ_RiDOWrPNGcMj9ZlieB0hmRljO1jQQJwaZMYvnlyIxM17V5-f32W_fuTX2QHrH5bOqhlE5Afe4YwpyUNCS4rX5br6RArjXBUK3znDTrhLC2ngD9jvkJTUqmNFaJgAyvBlz5LadnGfgPGBu4Y0jcJ27v54aCMfR-DUUyjIKzvHJND1A-gRgdK1p1lCYNUv72pzB20ALcqxMTpOO-wrQPAbmGyxxUcqyybnPJqaGYKfbg"/>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="bg-green-100 text-green-800 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Active</span>
+<span class="font-label-sm text-on-surface-variant">Livelihood</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Pradhan Mantri Kaushal Vikas Yojana</h4>
+<p class="font-label-sm text-on-surface-variant flex-1 mb-4">Skill certification scheme for sustainable livelihoods.</p>
+<button class="w-full border border-primary text-primary font-label-md py-2 rounded-lg hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[280px] bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="h-32 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A collection of official government documents and identification cards neatly organized on a clean white desk next to a pen. The scene is shot from a top-down angle with high-key lighting, creating a professional and trustworthy atmosphere. The palette is dominated by neutral whites and greys with subtle navy accents, reflecting a sense of order and institutional gravity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2QQDSftZaqRkfUP90fJlrAo3q4gvoh7x4-imPYOpftNZyuKwXAtUHfGXGibrVPTAsyHz1i7OgLyshJ7HQDcAKReoTleg7R9DlZcJe0vfbdFoKRdjK01SljQXicohnll_qRfOI8JmYZXBcabEoxHjLnoUAOuVKbEq4jGVnONJJngGZVzqHklOUCbW9JUUdBWPXkPGc6ibKDa4SeGMOmc_3pr4yw--fU-Xweq2RDMGFXnqW3hEnvqDrVuL5QbmoeM4mn0Mbo0ci_P0"/>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Urgent</span>
+<span class="font-label-sm text-on-surface-variant">E-Documentation</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Jan Dhan Yojana - Phase 2</h4>
+<p class="font-label-sm text-on-surface-variant flex-1 mb-4">Financial inclusion program for bank account access.</p>
+<button class="w-full border border-primary text-primary font-label-md py-2 rounded-lg hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Notifications Section -->
+<section class="pb-8">
+<h3 class="font-headline-sm text-primary mb-4">Recent Updates</h3>
+<div class="space-y-3">
+<div class="flex gap-4 p-3 bg-surface-container-low rounded-xl border border-transparent hover:border-outline-variant transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="description">description</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h5 class="font-label-md text-on-surface">Application Approved</h5>
+<span class="font-label-sm text-outline">2h ago</span>
+</div>
+<p class="font-label-sm text-on-surface-variant">Your request for PMKVY enrollment has been successfully processed.</p>
+</div>
+</div>
+<div class="flex gap-4 p-3 bg-surface-container-low rounded-xl border border-transparent hover:border-outline-variant transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="campaign">campaign</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h5 class="font-label-md text-on-surface">New Scholarship Policy</h5>
+<span class="font-label-sm text-outline">Yesterday</span>
+</div>
+<p class="font-label-sm text-on-surface-variant">Read about the updated criteria for higher education grants.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Component -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-3 pb-safe bg-surface-container-lowest dark:bg-surface-container-low shadow-md rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-primary dark:text-secondary-fixed-dim font-bold transition-transform duration-200 scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+<div class="w-1 h-1 bg-secondary rounded-full mt-0.5"></div>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-label-sm text-label-sm mt-1">Schemes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-label-sm text-label-sm mt-1">Meetings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="font-label-sm text-label-sm mt-1">My Docs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="more_horiz">more_horiz</span>
+<span class="font-label-sm text-label-sm mt-1">More</span>
+</a>
+</nav>
+<!-- FAB Button - Suppressed for Home if focus is content, but here it serves as primary action -->
+<div class="fixed bottom-24 right-4 z-40">
+<button class="bg-secondary text-white w-14 h-14 rounded-2xl shadow-xl flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[28px]" data-icon="add" style="font-variation-settings: 'wght' 600;">add</span>
+</button>
+</div>
+<script>
+        // Simple Micro-interactions
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('click', (e) => {
+                // Haptic feedback simulation or ripple effect can go here
+            });
+        });
+        
+        // Active state simulation for Bottom Navigation
+        const navItems = document.querySelectorAll('nav a');
+        navItems.forEach(item => {
+            item.addEventListener('click', (e) => {
+                navItems.forEach(i => {
+                    i.classList.remove('text-primary', 'dark:text-secondary-fixed-dim', 'font-bold', 'scale-95');
+                    i.classList.add('text-on-surface-variant', 'dark:text-outline');
+                    const dot = i.querySelector('.w-1');
+                    if(dot) dot.remove();
+                });
+                item.classList.add('text-primary', 'dark:text-secondary-fixed-dim', 'font-bold', 'scale-95');
+                item.classList.remove('text-on-surface-variant', 'dark:text-outline');
+                const dot = document.createElement('div');
+                dot.className = 'w-1 h-1 bg-secondary rounded-full mt-0.5';
+                item.appendChild(dot);
+            });
+        });
+    </script>
+</body></html>
